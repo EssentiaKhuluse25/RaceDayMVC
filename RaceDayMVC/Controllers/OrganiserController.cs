@@ -63,6 +63,7 @@ namespace RaceDayMVC.Controllers
 
             ViewBag.Error = "Failed to create event. Check API connection.";
             return View(newEvent);
+            // Handles organizer actions
         }
     }
 
