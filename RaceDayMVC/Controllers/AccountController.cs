@@ -13,7 +13,7 @@ namespace RaceDayMVC.Controllers
             _httpClientFactory = httpClientFactory; 
         }
 
-        [HttpGet]
+        [HttpGet] 
         public IActionResult Login()
         {
             return View();
