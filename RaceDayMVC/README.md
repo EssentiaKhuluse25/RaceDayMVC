@@ -6,7 +6,7 @@ This is the MVC web application front-end for the RaceDay platform. It consumes 
 
 Before running this application, ensure you have the following installed and running:
 1. **Docker Desktop** (Must be running in the background).
-2. **The Part 2 API** must be running locally (e.g., `https://localhost:7000`).
+2. **The Part 2 API** must be running locally (e.g., `https://localhost:7000`). 
 
 ## Docker Setup and Run Instructions
 
