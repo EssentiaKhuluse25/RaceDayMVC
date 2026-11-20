@@ -9,7 +9,7 @@ namespace RaceDayMVC.Controllers
             var role = HttpContext.Session.GetString("UserRole");
             if (role != "Participant") return RedirectToAction("Login", "Account");
 
-            return View();
+            return View(); //end of Participant
         }
     }
 }
