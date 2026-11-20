@@ -1,5 +1,5 @@
 var builder = WebApplication.CreateBuilder(args);
-
+// Application startup
 // Add MVC services
 builder.Services.AddControllersWithViews();
 
