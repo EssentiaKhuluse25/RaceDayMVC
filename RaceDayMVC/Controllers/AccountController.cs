@@ -10,7 +10,7 @@ namespace RaceDayMVC.Controllers
 
         public AccountController(IHttpClientFactory httpClientFactory)
         {
-            _httpClientFactory = httpClientFactory;
+            _httpClientFactory = httpClientFactory; 
         }
 
         [HttpGet]
