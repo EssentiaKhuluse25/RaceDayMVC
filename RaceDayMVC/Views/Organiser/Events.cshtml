@@ -1,0 +1,30 @@
+﻿@model IEnumerable<RaceDayMVC.Controllers.EventDto>
+@{
+    ViewData["Title"] = "Manage Events";
+}
+
+<div class="container mt-5">
+    <h2>Manage Events</h2>
+    <a asp-action="CreateEvent" class="btn btn-success mb-3">Create New Event</a>
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Date</th>
+                <th>Location</th>
+                <th>Type</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.Name</td>
+                    <td>@item.Date.ToShortDateString()</td>
+                    <td>@item.Location</td>
+                    <td>@item.EventType</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

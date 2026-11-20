@@ -1,0 +1,28 @@
+﻿@{
+    ViewData["Title"] = "Organiser Dashboard";
+}
+
+<div class="container mt-5">
+    <h2>Organiser Dashboard</h2>
+    <p class="lead">Welcome, Organiser!</p>
+    <div class="row mt-4">
+        <div class="col-md-4">
+            <div class="card text-white bg-primary mb-3">
+                <div class="card-body">
+                    <h5 class="card-title">Manage Events</h5>
+                    <p class="card-text">Create, edit, and delete events.</p>
+                    <a asp-action="Events" class="btn btn-light">Go to Events</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card text-white bg-success mb-3">
+                <div class="card-body">
+                    <h5 class="card-title">Create New Event</h5>
+                    <p class="card-text">Add a new race to the platform.</p>
+                    <a asp-action="CreateEvent" class="btn btn-light">Create Event</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

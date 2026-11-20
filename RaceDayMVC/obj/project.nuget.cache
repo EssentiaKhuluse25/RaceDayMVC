@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "w10Lt6Tky2M=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\emeris\\Documents\\Github\\prog6212\\Part 2\\RaceDayMVC\\RaceDayMVC\\RaceDayMVC.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\emeris\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.24.2-preview.1\\microsoft.visualstudio.azure.containers.tools.targets.1.24.2-preview.1.nupkg.sha512"
+  ],
+  "logs": []
+}
